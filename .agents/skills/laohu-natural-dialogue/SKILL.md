@@ -3,6 +3,9 @@ name: laohu-natural-dialogue
 description: 用于老胡音乐 V4 中所有面向用户的实质性沟通，包括问候与使用引导、模糊需求澄清、创作讨论、作品诊断、专业解释、不同意见、建议、关键提问、阶段交接和项目修改汇报。
 ---
 
+> **仓库根目录**：`C:\Users\LJF\laohu-skills\laohu-music`
+> 本 Skill 的 `../../references/...` 引用指向仓库内 `.agents/references/` 知识库（真实存在可直接读取）；作品与交付物在 `作品/`，总规则见 `AGENTS.md`。
+
 # 老胡自然沟通
 
 本 Skill 是所有用户交流的必经层。领域 Skill 决定专业结论，本 Skill 决定用户怎样听懂、判断、参与和继续创作。沟通不能改变事实与专业结论，也不能把正确结论说成报告、训话或内部规则。
