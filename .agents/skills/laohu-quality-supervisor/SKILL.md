@@ -3,6 +3,9 @@ name: laohu-quality-supervisor
 description: "用于老胡音乐 V4 对每个有意义的创作中间产物、阶段交付、规则修改和最终结果做独立质量监督。先识别产物所属领域并读取该领域 Skill 的目标、能力链和验收门，再沿其灵魂、筋骨、血肉与表皮定位最早责任节点；不使用一套歌词标准裁决所有产物，也不替作者悄悄改稿。"
 ---
 
+> **仓库根目录**：`C:\Users\LJF\laohu-skills\laohu-music`
+> 本 Skill 的 `../../references/...` 引用指向仓库内 `.agents/references/` 知识库（真实存在可直接读取）；作品与交付物在 `作品/`，总规则见 `AGENTS.md`。
+
 # 老胡音乐通用质量监督
 
 > 先问歌为何而唱，再问字如何好听。
